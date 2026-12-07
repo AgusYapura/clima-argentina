@@ -2,7 +2,7 @@
 name = "clima-argentina"
 version = "0.1.0"
 description = "Pipeline de datos del clima de las 24 capitales de Argentina (Open-Meteo, dlt, dbt, Dagster, GitHub Actions)"
-requires-python = ">=3.11"
+requires-python = ">=3.11,<3.14"
 dependencies = [
     "dlt[motherduck]",
     "duckdb",
