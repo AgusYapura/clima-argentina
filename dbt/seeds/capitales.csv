@@ -1,0 +1,25 @@
+location_id,provincia_id,provincia,localidad,etiqueta,pais,lat,lon,zona_horaria,es_representativa,peso,activa
+1,02,Ciudad Autónoma de Buenos Aires,CABA,CABA,Argentina,-34.6037,-58.3816,America/Argentina/Buenos_Aires,true,1,true
+2,06,Buenos Aires,La Plata,Buenos Aires (La Plata),Argentina,-34.9215,-57.9545,America/Argentina/Buenos_Aires,true,1,true
+3,10,Catamarca,San Fernando del Valle de Catamarca,Catamarca (San Fernando del Valle de Catamarca),Argentina,-28.4696,-65.7852,America/Argentina/Buenos_Aires,true,1,true
+4,14,Córdoba,Córdoba,Córdoba,Argentina,-31.4201,-64.1888,America/Argentina/Buenos_Aires,true,1,true
+5,18,Corrientes,Corrientes,Corrientes,Argentina,-27.4692,-58.8306,America/Argentina/Buenos_Aires,true,1,true
+6,22,Chaco,Resistencia,Chaco (Resistencia),Argentina,-27.4606,-58.9839,America/Argentina/Buenos_Aires,true,1,true
+7,26,Chubut,Rawson,Chubut (Rawson),Argentina,-43.3002,-65.1023,America/Argentina/Buenos_Aires,true,1,true
+8,30,Entre Ríos,Paraná,Entre Ríos (Paraná),Argentina,-31.7333,-60.5297,America/Argentina/Buenos_Aires,true,1,true
+9,34,Formosa,Formosa,Formosa,Argentina,-26.1775,-58.1781,America/Argentina/Buenos_Aires,true,1,true
+10,38,Jujuy,San Salvador de Jujuy,Jujuy (San Salvador de Jujuy),Argentina,-24.1858,-65.2995,America/Argentina/Buenos_Aires,true,1,true
+11,42,La Pampa,Santa Rosa,La Pampa (Santa Rosa),Argentina,-36.6203,-64.2906,America/Argentina/Buenos_Aires,true,1,true
+12,46,La Rioja,La Rioja,La Rioja,Argentina,-29.4131,-66.8558,America/Argentina/Buenos_Aires,true,1,true
+13,50,Mendoza,Mendoza,Mendoza,Argentina,-32.8895,-68.8458,America/Argentina/Buenos_Aires,true,1,true
+14,54,Misiones,Posadas,Misiones (Posadas),Argentina,-27.3671,-55.8961,America/Argentina/Buenos_Aires,true,1,true
+15,58,Neuquén,Neuquén,Neuquén,Argentina,-38.9516,-68.0591,America/Argentina/Buenos_Aires,true,1,true
+16,62,Río Negro,Viedma,Río Negro (Viedma),Argentina,-40.8135,-62.9967,America/Argentina/Buenos_Aires,true,1,true
+17,66,Salta,Salta,Salta,Argentina,-24.7821,-65.4232,America/Argentina/Buenos_Aires,true,1,true
+18,70,San Juan,San Juan,San Juan,Argentina,-31.5375,-68.5364,America/Argentina/Buenos_Aires,true,1,true
+19,74,San Luis,San Luis,San Luis,Argentina,-33.2950,-66.3356,America/Argentina/Buenos_Aires,true,1,true
+20,78,Santa Cruz,Río Gallegos,Santa Cruz (Río Gallegos),Argentina,-51.6230,-69.2168,America/Argentina/Buenos_Aires,true,1,true
+21,82,Santa Fe,Santa Fe,Santa Fe,Argentina,-31.6333,-60.7000,America/Argentina/Buenos_Aires,true,1,true
+22,86,Santiago del Estero,Santiago del Estero,Santiago del Estero,Argentina,-27.7951,-64.2615,America/Argentina/Buenos_Aires,true,1,true
+23,90,Tucumán,San Miguel de Tucumán,Tucumán (San Miguel de Tucumán),Argentina,-26.8083,-65.2176,America/Argentina/Buenos_Aires,true,1,true
+24,94,Tierra del Fuego,Ushuaia,Tierra del Fuego (Ushuaia),Argentina,-54.8019,-68.3030,America/Argentina/Buenos_Aires,true,1,true

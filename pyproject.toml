@@ -1,0 +1,22 @@
+[project]
+name = "clima-argentina"
+version = "0.1.0"
+description = "Pipeline de datos del clima de las 24 capitales de Argentina (Open-Meteo, dlt, dbt, Dagster, GitHub Actions)"
+requires-python = ">=3.11"
+dependencies = [
+    "dlt[motherduck]",
+    "duckdb",
+    "pyarrow",
+    "requests",
+    "dbt-duckdb",
+    "dagster",
+    "dagster-dbt",
+    "dagster-webserver",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clima"]
