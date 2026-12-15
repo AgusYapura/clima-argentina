@@ -45,10 +45,10 @@ VARIABLES_BASE = [
 VARIABLES_A_VERIFICAR = [
     "relative_humidity_2m_mean",
     "surface_pressure_mean",
+    "pressure_msl_mean",  # presión a nivel del mar (solo hace falta si se comparan ubicaciones)
     "cloud_cover_mean",
     "dew_point_2m_mean",
 ]
-
 
 def pedir_datos_diarios(variables):
     """Hace UN pedido a la API y devuelve el JSON (o None si falló)."""
